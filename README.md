@@ -1,6 +1,6 @@
 # Mohamed Fawzi
 
-AI student in Egypt, learning machine learning and computer vision by building small, complete projects and explaining every step.
+CS graduate in Egypt, working on machine learning and computer vision by building small, complete projects and explaining every step.
 
 ## Projects
 
